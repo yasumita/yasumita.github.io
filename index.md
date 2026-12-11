@@ -1,10 +1,10 @@
 ---
-last_updated: "2026-10-19"
+last_updated: "2026-12-11"
 ---
 
 # Yasuaki Sumita
 
-Hello. I'm Yasuaki Sumita (角田 康明), a 1st-year PhD student at Kashima-Takeuchi Lab, Intelligence Science and Technology Course, Graduate School of Informatics, Kyoto University.
+Hello. I'm Yasuaki Sumita (角田 康明), a 1st-year PhD student at [Kashima-Takeuchi Lab](http://www.ml.ist.i.kyoto-u.ac.jp/en/), [Graduate School of Informatics](https://www.i.kyoto-u.ac.jp/en/), [Kyoto University](https://www.kyoto-u.ac.jp/en/).
 
 ## Contact
 
@@ -13,10 +13,10 @@ Hello. I'm Yasuaki Sumita (角田 康明), a 1st-year PhD student at Kashima-Tak
 - [LinkedIn](https://www.linkedin.com/in/yasuaki-sumita-530815357)
 - [ORCID](https://orcid.org/0009-0003-0453-734X)
 
-## Interests
+## Research Interests
 
 - Natural Language Processing
-  - Large Language Models
+  - Especially, evaluation of large language models
 - Machine Learning
 
 ## Publications
@@ -33,6 +33,7 @@ Hello. I'm Yasuaki Sumita (角田 康明), a 1st-year PhD student at Kashima-Tak
 
 ## Experiences
 
+- Teaching Assistant (Computer Science Laboratory and Exercise 4). Faculty of Engineering, Kyoto University. 2026.11 -- 2027.1.
 - Research Internship. NTT Social Informatics Laboratories. 2024.8.
 - Software Engineer (part-time). Studio Radish. 2022.5 -- 2026.3.
 
@@ -45,7 +46,7 @@ Hello. I'm Yasuaki Sumita (角田 康明), a 1st-year PhD student at Kashima-Tak
 - Doctoral Program. Graduate School of Informatics, Kyoto University. 2026.4 -- Present.
   - Supervisor: Prof. Hisashi Kashima
 - Master of Informatics. Graduate School of Informatics, Kyoto University. 2024.4 -- 2026.3.
-  - Supervisor: Prof. Toshiyuki Tanaka
+  - Supervisor: Prof. Toshiyuki Tanaka, Prof. Tomoharu Iwata
 - Bachelor of Engineering. Undergraduate School of Informatics and Mathematical Science, Faculty of Engineering, Kyoto University. 2020.4 -- 2024.3.
   - Supervisor: Prof. Hisashi Kashima
 - Komaba Toho High School. 2017.4 -- 2020.3.
